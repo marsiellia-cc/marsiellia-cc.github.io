@@ -2,7 +2,7 @@
 <html lang="en">
 <head>
 <meta charset="utf-8">
-<script>if(location.hostname==='marsiellia-cc.github.io'){const m=document.createElement('meta');m.httpEquiv='Content-Security-Policy';m.content="default-src 'none'; script-src 'self' 'sha256-BnN2I3Et/qzuz1W6TVkBzteMZTfx7kebAGIcnw2el+U='; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' data: https://marsiellia.goatcounter.com; media-src 'self'; connect-src https://marsiellia.goatcounter.com; base-uri 'none'; form-action 'none'";document.head.append(m)}</script>
+<script>if(location.hostname==='marsiellia-cc.github.io'){const m=document.createElement('meta');m.httpEquiv='Content-Security-Policy';m.content="default-src 'none'; script-src 'self' 'sha256-wMSBCQpjxJzNhzl+H0o5RSDA9Q3zaYsnmWX9RDWYvso='; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' data: https://marsiellia.goatcounter.com; media-src 'self'; connect-src https://marsiellia.goatcounter.com; base-uri 'none'; form-action 'none'";document.head.append(m)}</script>
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>sway hair: hair physics mod for The Sims 4</title>
 <meta name="description" content="sway hair is a hair physics mod for The Sims 4 by marsiellia. Moving hair for EA and CC hairstyles, in Create a Sim and in live mode.">
@@ -220,7 +220,7 @@
 
 <script src="content.js?v=81fbc8b3"></script>
 <script src="lang.js?v=88575397"></script>
-<script src="site.js?v=572a09ad"></script>
+<script src="site.js?v=92f715fc"></script>
 <script>
 {
 onLang.push((l,t)=>{
@@ -230,7 +230,7 @@ onLang.push((l,t)=>{
   const W=WORDS[l].log,vid=v=>'v-'+v.version.replace(/\W+/g,'-'),list=(h,o)=>{const a=o&&(o[l]||o.en)||[];return a.length?`<h3>${esc(h)}</h3><ul class="h">${a.map(x=>`<li>${esc(x)}</li>`).join('')}</ul>`:''};
   $('#changes').innerHTML=VERSIONS.filter(v=>v.added||v.fixed).map(v=>`<article class="post" id="${vid(v)}"><p class="meta">${esc(v.date[l]||v.date.en||v.date)}</p><h2>${esc(W[0])} ${esc(v.version)}</h2>${list(W[1],v.added)}${list(W[2],v.fixed)}</article>`).join('');
   const n=VERSIONS[0];$('#latest').innerHTML=n.file?link(n.file,`${t[5]} ${n.version}`,'big'):`<span class="off">${esc(n.version)}: ${t[7]}</span>`;
-    if(n.added||n.fixed)$('#latest').innerHTML+=`<a href="#${vid(n)}">${esc($(`nav a[href="#devlog"] .${l==='ru'?'ru':'en'}`).textContent)}: ${esc(W[0])} ${esc(n.version)}</a>`});
+    if(n.added||n.fixed)$('#latest').innerHTML+=`<a href="#${vid(n)}">${esc($(`nav a[href$="#devlog"] .${l==='ru'?'ru':'en'}`).textContent)}: ${esc(W[0])} ${esc(n.version)}</a>`});
 start('home');
 }
 </script>

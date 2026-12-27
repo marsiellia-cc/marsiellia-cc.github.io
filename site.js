@@ -20,7 +20,7 @@ $$('.vid[data-speed]').forEach(b=>{const v=b.querySelector('video');v.addEventLi
 calm.addEventListener('change',()=>{$$('video').forEach(v=>v.load());videos()});
 const start=(first,opened)=>{let was;
   const ids=$$('main>section').map(s=>s.id.slice(2)),show=()=>{const h=location.hash.slice(1),inner=!ids.includes(h)&&h&&document.getElementById(h),id=ids.includes(h)?h:inner&&inner.closest('main>section')?inner.closest('main>section').id.slice(2):first;
-    $$('main>section').forEach(s=>s.classList.toggle('on',s.id==='p-'+id));$$('nav a').forEach(a=>a.getAttribute('href')==='#'+id?a.setAttribute('aria-current','page'):a.removeAttribute('aria-current'));
+    $$('main>section').forEach(s=>s.classList.toggle('on',s.id==='p-'+id));$$('nav a').forEach(a=>a.hash==='#'+id?a.setAttribute('aria-current','page'):a.removeAttribute('aria-current'));
         if(was!==id)scrollTo({top:0,behavior:'instant'});else if(!inner)scrollTo(0,0);if(inner)inner.scrollIntoView(was?{}:{behavior:'instant'});was=id;if(opened)opened(id)};
   $$('.out,.links').forEach(o=>o.innerHTML=Object.entries(LINKS).map(([k,u])=>u?`<a href="${esc(u)}" rel="noopener">${esc(k)}</a>`:`<span>${esc(k)}</span>`).join(''));
   const here=location.pathname.split('/').pop().replace(/\.html$/,''),rest=MODS.filter(m=>m.page.replace(/\.html$/,'')!==here);
