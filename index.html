@@ -55,7 +55,7 @@
 
 <script src="content.js?v=81fbc8b3"></script>
 <script src="lang.js?v=88575397"></script>
-<script src="site.js?v=92f715fc"></script>
+<script src="site.js?v=9820a5a9"></script>
 <script>
 onLang.push(l=>{$('#cards').innerHTML=MODS.map(m=>`<article class="post card"><a href="${esc(m.page)}" tabindex="-1" aria-hidden="true"><span class="vid"><video src="${esc(m.video)}" poster="${esc(m.still)}" muted loop playsinline preload="none"></video></span></a><div><h2><a href="${esc(m.page)}">${esc(m.name)}</a>${m.stage?` <small class="beta">${esc(m.stage)}</small>`:''}</h2><p>${esc(m.text[l]||m.text.en)}</p><p><a class="big" href="${esc(m.page)}">${esc(WORDS[l].open)}</a></p></div></article>`).join('')});
 start('mods');

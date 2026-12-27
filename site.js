@@ -12,7 +12,7 @@ const lang=l=>{if(!Object.keys(WORDS).includes(l))l='en';root.lang=l;const w=WOR
   if($('.mail')){const m=w.mail;$('.mail').innerHTML=EMAIL?`<b>${esc(EMAIL)}</b><br><br><a class="big" href="mailto:${esc(EMAIL)}?subject=${encodeURIComponent(m[2])}&body=${encodeURIComponent(m[3])}">${esc(m[1])}</a>`:`<span class="off">${esc(m[0])}</span>`}
   $$('[data-legal]').forEach(a=>a.textContent=w.legal[a.dataset.legal]);$$('.addr').forEach(a=>a.innerHTML=`<a href="mailto:${esc(EMAIL)}"><b>${esc(EMAIL)}</b></a>`);
   $$('.sup').forEach(a=>{if(LINKS.patreon)a.href=LINKS.patreon});onLang.forEach(f=>f(l,w.table));videos();
-    $$('a[href^="http"]').forEach(a=>{a.target="_blank";a.rel="noopener"})};
+    $$('a[href^="http"]').forEach(a=>{if(a.host!==location.host){a.target="_blank";a.rel="noopener"}})};
 const calm=matchMedia('(prefers-reduced-motion:reduce)');
 const seen=new IntersectionObserver(es=>es.forEach(({target:v,isIntersecting:on})=>{if(on&&!calm.matches){v.muted=true;v.play().catch(()=>{})}else v.pause()}),{threshold:.15});
 const videos=()=>{seen.disconnect();$$('video').forEach(v=>seen.observe(v))};
