@@ -1,0 +1,238 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self' 'sha256-BnN2I3Et/qzuz1W6TVkBzteMZTfx7kebAGIcnw2el+U='; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' data: https://marsiellia.goatcounter.com; media-src 'self'; connect-src https://marsiellia.goatcounter.com; base-uri 'none'; form-action 'none'">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>sway hair: hair physics mod for The Sims 4</title>
+<meta name="description" content="sway hair is a hair physics mod for The Sims 4 by marsiellia. Moving hair for EA and CC hairstyles, in Create a Sim and in live mode.">
+<link href="https://fonts.googleapis.com/css2?family=Lora:wght@700&family=Roboto:wght@400;700&display=swap" rel="stylesheet">
+<link rel="icon" href="favicon.ico" sizes="32x32">
+<link rel="icon" href="icon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="icon-180.png">
+<link rel="stylesheet" href="style.css?v=66946a02">
+</head>
+<body data-text="text">
+<div class="blog">
+<header class="side">
+  <a class="up" href="index.html"><span class="en">&larr; all mods</span><span class="ru">&larr; все моды</span></a>
+  <h1>sway<br> hair</h1>
+  <p class="en">a real-time hair physics mod for The Sims 4. made by marsiellia.</p>
+  <p class="ru">мод на физику волос в реальном времени для The Sims 4. делает marsiellia.</p>
+  <nav aria-label="Pages">
+    <a href="#home"><span class="en">about the mod</span><span class="ru">о моде</span></a>
+    <a href="#features"><span class="en">features</span><span class="ru">возможности</span></a>
+    <a href="#get"><span class="en">download</span><span class="ru">скачать</span></a>
+    <a href="#install"><span class="en">install</span><span class="ru">установка</span></a>
+    <a href="#devlog"><span class="en">devlog</span><span class="ru">дневник</span></a>
+    <a href="#faq"><span class="en">questions</span><span class="ru">вопросы</span></a>
+    <a href="#contact"><span class="en">contact</span><span class="ru">контакты</span></a>
+    <a class="sup" rel="noopener"><span class="en">support</span><span class="ru">поддержать</span></a>
+  </nav>
+  <div class="more" hidden><h2 class="en">other mods</h2><h2 class="ru">другие моды</h2><div id="others"></div></div>
+  <div class="lang" role="group" aria-label="Language"><button id="l-en" type="button" lang="en">english</button><button id="l-fr" type="button" lang="fr">français</button><button id="l-es" type="button" lang="es">español</button><button id="l-ru" type="button" lang="ru">русский</button><button id="l-de" type="button" lang="de">deutsch</button><button id="l-pt" type="button" lang="pt-BR">português</button></div>
+  <div class="out"></div>
+</header>
+<main>
+
+<section id="p-home">
+  <div class="post feat first"><span class="vid"><video src="video/waves-walk-back-framed.mp4" poster="video/waves-walk-back-framed-still.webp" muted loop playsinline preload="none" role="img" aria-label="Sims 4 long wavy hair with a braid swinging as the sim walks, seen from behind"></video></span>
+    <div>
+    <h2 class="en">hair that moves when your sim does</h2><h2 class="ru">волосы, которые двигаются вместе с симом</h2>
+    <p class="en">In The Sims 4 hair is glued to the head. sway hair makes it dynamic: it lags behind on turns, swings with every step and streams back when your sim runs.</p>
+    <p class="ru">В The Sims 4 волосы будто приклеены к голове. Со sway hair они оживают: чуть отстают на поворотах, качаются на каждом шаге и летят назад, когда сим бежит.</p>
+    <p><a class="big" href="#get"><span class="en">go to downloads</span><span class="ru">к скачиванию</span></a></p>
+    </div>
+  </div>
+  <div class="duo">
+    <div class="post"><h3 class="en">what it does</h3><h3 class="ru">что умеет</h3>
+      <ul class="h en"><li>works in Create a Sim and in live mode</li><li>works with EA hair and CC hair, Maxis Match and alpha, nothing to convert</li><li>long hair, ponytails, braids and small loose strands</li><li>hair rests on shoulders and clothes, and arms push it aside</li><li>works under hats</li><li>four styles, from calm to bold, switched with one key</li></ul>
+      <ul class="h ru"><li>работает в CAS и в режиме жизни</li><li>дружит с причёсками EA и CC, Maxis Match и альфа, переделывать ничего не нужно</li><li>качает длинные волосы, хвосты, косы и даже мелкие прядки</li><li>волосы ложатся на плечи и одежду, а руки их отодвигают</li><li>под шляпами тоже работает</li><li>есть четыре стиля, от спокойного до смелого, они меняются одной клавишей</li></ul>
+      <p><a href="#features"><span class="en">everything it can do, wet hair included</span><span class="ru">посмотреть всё, что он умеет, и мокрые волосы тоже</span></a></p></div>
+    <div class="post"><h3 class="en">good to know first</h3><h3 class="ru">что важно знать сразу</h3>
+      <ul class="h en"><li>Windows only, with the DirectX 11 version of the game</li><li>it needs ReShade, a free program (see <a href="#install">install</a>)</li><li>only one file is required, it goes next to the game itself. For hair that gets wet from water, add a folder to Mods too</li><li>babies, toddlers and pets keep their usual hair for now</li><li>not every hairstyle looks good with it (see <a href="#faq">questions</a>)</li></ul>
+      <ul class="h ru"><li>мод работает только на Windows и с игрой на DirectX 11</li><li>ему нужен ReShade, это бесплатная программа (как её поставить, рассказываю в <a href="#install">установке</a>)</li><li>обязательный файл всего один, он кладётся прямо к игре. А чтобы волосы мокли от воды, понадобится ещё папка в Mods</li><li>у младенцев, малышей и питомцев волосы пока обычные</li><li>не все причёски с модом выглядят хорошо (почему так, написано в <a href="#faq">вопросах</a>)</li></ul></div>
+  </div>
+</section>
+
+<section id="p-features">
+  <div class="post">
+    <h2 class="en">features</h2><h2 class="ru">возможности</h2>
+    <div class="feat"><span class="vid"><video src="video/straight-spin-framed.mp4" poster="video/straight-spin-framed-still.webp" muted loop playsinline preload="none" role="img" aria-label="Sims 4 long straight hair swinging as the sim turns around"></video></span>
+      <div><h3 class="en">// movement</h3><h3 class="ru">// движение</h3>
+      <p class="en">Hair sways from side to side, streams back when your sim runs and hangs down when they lean over.</p><p class="ru">Волосы качаются из стороны в сторону, развеваются на бегу и свисают вниз, если сим наклонится.</p></div></div>
+    <div class="feat"><span class="vid"><video src="video/curly-bob-back-framed.mp4" poster="video/curly-bob-back-framed-still.webp" muted loop playsinline preload="none" role="img" aria-label="Sims 4 curly bob with hair physics bouncing at every step, seen from behind"></video></span>
+      <div><h3 class="en">// bouncing</h3><h3 class="ru">// подпрыгивание</h3>
+      <p class="en">Hair bounces softly with every step. Not your thing? Turn it off in the mod settings, under “Bounce”.</p><p class="ru">Волосы мягко подпрыгивают. Если Вам не нравится этот эффект, его можно отключить в настройках мода, в строке «Bounce».</p></div></div>
+    <div class="feat"><span class="vid" data-speed="×8" data-from="3" data-to="8.4"><video src="video/wet-cycle-framed.mp4" poster="video/wet-cycle-framed-still.webp" muted loop playsinline preload="none" role="img" aria-label="Sims 4 long hair getting wet and dark, then drying, the drying is shown 8 times faster"></video></span>
+      <div><h3 class="en">// wet hair</h3><h3 class="ru">// намокание</h3>
+      <p class="en">If your sim gets caught in the rain or goes for a swim, their hair gets wet. It changes shape and gets heavier (so it moves less). Don’t worry, it will dry soon, and you can see the countdown in the moodlet.<br><br>If you don’t want the wet hair effect, you can turn it off. If you don’t need it at all, delete the files that make it work: that’s the <code>[marsiellia]_sway_hair</code> folder inside <code>Mods</code>, with a <code>.ts4script</code> and a <code>.package</code> in it. And if you’d like to keep the mod and just turn wet hair off, keep the hair wet, or start the drying again, pick that in the mod settings, under “Wet hair”.</p><p class="ru">Если сим попал под дождь или искупался, его волосы намокнут. Они поменяют форму и потяжелеют (будут меньше двигаться). Не переживайте, они скоро высохнут, обратный отсчёт Вы можете посмотреть в муди.<br><br>Если Вы не хотите эффект мокрых волос, то намокание можно выключить. Если оно Вам не нужно совсем, удалите файлы, связанные с намоканием: это папка <code>[marsiellia]_sway_hair</code> в папке <code>Mods</code>, в ней лежат <code>.ts4script</code> и <code>.package</code>. А если хотите оставить мод и просто отключить намокание, включить мокрое состояние волос или включить «сушку» заново, выберите это в настройках мода, в строке «Wet hair».</p></div></div>
+    <div class="feat"><span class="vid"><video src="video/life-mode-framed.mp4" poster="video/life-mode-framed-still.webp" muted loop playsinline preload="none" role="img" aria-label="Sims in live mode running on a treadmill, looking at a phone and chatting while their hair moves"></video></span>
+      <div><h3 class="en">// live mode</h3><h3 class="ru">// режим жизни</h3>
+      <p class="en">The mod works not only in Create a Sim, but in live mode too. Hair moves while your sims chat, go for a run, work out and just live their lives.</p><p class="ru">Мод работает не только в CAS, но и в обычной игре. Волосы качаются, пока симы болтают, бегают, занимаются спортом и просто живут своей жизнью.</p></div></div>
+  </div>
+</section>
+
+<section id="p-get">
+  <div class="post">
+    <h2 class="en">download</h2><h2 class="ru">скачать</h2>
+    <p class="en">The mod is in beta, so bugs can happen. Found one? <a href="#contact">Write to me</a>. Check the <a href="#known">known issues</a> first. The newest version is on top. Older ones stay here in case you haven't updated the game.</p>
+    <p class="ru">Мод пока в бете, так что баги могут встретиться. Если поймаете такой, загляните сначала в <a href="#known">известные проблемы</a>, а если его там нет, <a href="#contact">напишите мне</a>. Самая новая версия всегда сверху. Старые я тоже оставляю, вдруг Вы ещё не обновили игру.</p>
+    <div id="latest"></div>
+    <table><thead id="vh"></thead><tbody id="vb"></tbody></table>
+  </div>
+  <div class="post">
+    <h3 class="en">which files you need</h3><h3 class="ru">какие файлы нужны</h3>
+    <p class="en">Everything is in one download. What to install is up to you.</p><p class="ru">Всё лежит в одном архиве, а что из него ставить, выбирайте сами.</p>
+    <ul class="h en"><li><b>Just the movement:</b> the main file, <code>[marsiellia]_sway_hair.addon64</code>, is enough. The mod works without the rest.</li><li><b>All features, with hair that gets wet from water:</b> add the <code>[marsiellia]_sway_hair</code> folder too. It holds a script (<code>.ts4script</code>) and a <code>.package</code> with the moodlets. You can still turn wet hair off at any time: pick “Always dry” under “Wet hair” in the mod settings.</li></ul>
+    <ul class="h ru"><li><b>Только движение волос:</b> хватит одного главного файла <code>[marsiellia]_sway_hair.addon64</code>. Остальные не обязательны.</li><li><b>Все функции, вместе с намоканием от воды:</b> положите ещё папку <code>[marsiellia]_sway_hair</code>. В ней скрипт (<code>.ts4script</code>) и <code>.package</code> с муди. Если мокрые волосы надоедят, намокание легко отключить: выберите «Always dry» в настройках мода, в строке «Wet hair».</li></ul>
+  </div>
+  <div class="duo">
+    <div class="post"><h3 class="en">only download it here</h3><h3 class="ru">скачивайте только отсюда</h3><p class="en">sway hair contains a program file, it is not just a .package. Please take it only from the links on this page, and don't re-upload it.</p><p class="ru">sway hair — это не просто .package, внутри есть программный файл. Поэтому ради Вашей же безопасности берите его только по ссылкам с этой страницы. И, пожалуйста, не перезаливайте.</p><p><a data-legal="0" href="terms.html#rules">mod rules</a></p></div>
+    <div class="post"><h3 class="en">free for everyone</h3><h3 class="ru">бесплатно для всех</h3><p class="en">The mod costs nothing. If you'd like to support it, or want longer posts with pictures and gifs, those live on my Patreon.</p><p class="ru">Мод бесплатный, и платить за него не нужно. А если захочется меня поддержать или почитать подробные посты с картинками и гифками, заглядывайте на мой Патреон.</p><p><a class="sup" rel="noopener"><span class="en">support on Patreon</span><span class="ru">поддержать на Патреоне</span></a></p></div>
+  </div>
+</section>
+
+<section id="p-install">
+  <div class="post">
+    <h2 class="en">install</h2><h2 class="ru">установка</h2>
+    <ol class="s en">
+      <li><h3>Close the game</h3>Windows won't let you replace the file while it is running.</li>
+      <li><h3>Get ReShade with add-on support</h3>Go to <a href="https://reshade.me" rel="noopener">reshade.me</a> and pick the build with <b>full add-on support</b>, version 6.9.1 or newer. The regular one will not load the mod.</li>
+      <li><h3>Point it at the game</h3>In the installer choose <code>TS4_x64.exe</code> from <code>The Sims 4\Game\Bin</code>, then DirectX 10/11/12. You can skip the effects, the mod doesn't use them.</li>
+      <li><h3>Add sway hair</h3>Unzip the download and put the main file, <code>[marsiellia]_sway_hair.addon64</code>, into the same <code>Game\Bin</code> folder. Want hair to get wet from water? Put the <code>[marsiellia]_sway_hair</code> folder into your <code>Mods</code> folder too, and allow script mods in the game options.</li>
+      <li><h3>Start the game and open Create a Sim</h3>Pick long hair and turn your sim with the mouse. If it swings, you're done.</li>
+    </ol>
+    <ol class="s ru">
+      <li><h3>Закройте игру</h3>Пока игра запущена, Windows не даст заменить файл.</li>
+      <li><h3>Скачайте ReShade с поддержкой аддонов</h3>Зайдите на <a href="https://reshade.me" rel="noopener">reshade.me</a> и выберите вариант <b>with full add-on support</b>, версия 6.9.1 или новее. С обычным вариантом мод не заработает.</li>
+      <li><h3>Покажите ему, где игра</h3>В установщике выберите <code>TS4_x64.exe</code> в папке <code>The Sims 4\Game\Bin</code>, потом DirectX 10/11/12. Эффекты можно смело пропустить, моду они не нужны.</li>
+      <li><h3>Добавьте sway hair</h3>Распакуйте архив и положите главный файл <code>[marsiellia]_sway_hair.addon64</code> в ту же папку <code>Game\Bin</code>. Хотите, чтобы волосы мокли от воды? Тогда положите ещё папку <code>[marsiellia]_sway_hair</code> в папку <code>Mods</code> и разрешите в настройках игры моды со скриптами.</li>
+      <li><h3>Запустите игру и откройте CAS</h3>Наденьте на сима длинные волосы и покрутите его мышкой. Качаются? Значит, всё получилось!</li>
+    </ol>
+  </div>
+  <div class="post" id="settings">
+    <h2 class="en">mod settings</h2><h2 class="ru">настройки мода</h2>
+    <ol class="s en">
+      <li><h3>Press <kbd>Home</kbd> in the game</h3>ReShade opens on top of the game. On laptops <kbd>Home</kbd> is often hidden: try <kbd>Fn</kbd> and the left arrow.</li>
+      <li><h3>Skip the tutorial</h3>ReShade shows it the first time you open it. The button is called Skip Tutorial.</li>
+      <li><h3>Open the Add-ons tab</h3>It is at the top, next to Home.</li>
+      <li><h3>Click the arrow next to sway hair</h3>The settings unfold below it. Leave the checkbox by the name on, it turns the whole mod off.</li>
+      <li><h3>Choose what you like</h3>Style, Wet hair, Bounce and Strength. Changes show right away, and the mod remembers them. To close the menu, press <kbd>Home</kbd> again.</li>
+    </ol>
+    <ol class="s ru">
+      <li><h3>Нажмите <kbd>Home</kbd> прямо в игре</h3>Поверх игры откроется ReShade. На ноутбуках клавишу <kbd>Home</kbd> часто прячут: попробуйте <kbd>Fn</kbd> и стрелку влево.</li>
+      <li><h3>Пропустите обучение</h3>ReShade покажет его, когда Вы откроете меню в первый раз. Кнопка называется «Пропуск обучения» или Skip Tutorial.</li>
+      <li><h3>Откройте вкладку «Дополнения»</h3>Она вверху, рядом с «Главная». Если меню на английском, ищите Add-ons.</li>
+      <li><h3>Нажмите на стрелку рядом с sway hair</h3>Под ней раскроются настройки. Галочку у названия лучше не трогать: если её снять, мод выключится целиком.</li>
+      <li><h3>Выберите, что нравится</h3>Style — стиль, Wet hair — намокание, Bounce — подпрыгивание, Strength — сила. Всё меняется сразу, и мод запомнит Ваш выбор. Чтобы закрыть меню, ещё раз нажмите <kbd>Home</kbd>.</li>
+    </ol>
+  </div>
+  <div class="duo">
+    <div class="post"><h3 class="en">keys (if you want them)</h3><h3 class="ru">клавиши (если хочется)</h3>
+      <p class="en">All the settings are in the mod’s menu: <a href="#settings">here is how to open it</a>. If you’d rather switch them from the keyboard, tick “Use keys” there. The keys are off by default so they don’t clash with other mods and ReShade presets.</p><p class="ru">Все настройки есть в меню мода: вот <a href="#settings">как его открыть</a>. Если Вам удобнее переключать их с клавиатуры, поставьте там галочку «Use keys». По умолчанию клавиши выключены, чтобы не мешать другим модам и пресетам ReShade.</p>
+      <dl><dt><kbd>F6</kbd></dt><dd><span class="en">style: calm, natural, flowing, bold, off</span><span class="ru">стиль: спокойный, естественный, струящийся, смелый, выключено</span></dd><dt><kbd>F9</kbd></dt><dd><span class="en">strength</span><span class="ru">сила</span></dd><dt><kbd>F8</kbd></dt><dd><span class="en">bounce while walking</span><span class="ru">подпрыгивание при ходьбе</span></dd><dt><kbd>F7</kbd></dt><dd><span class="en">wet hair: by itself, always dry, always wet, drying</span><span class="ru">намокание: само от воды, всегда сухие, всегда мокрые, сушка</span></dd></dl></div>
+    <div class="post"><h3 class="en">to remove it</h3><h3 class="ru">как удалить</h3><p class="en">Delete <code>[marsiellia]_sway_hair.addon64</code> from <code>Game\Bin</code> and, if you added it, the <code>[marsiellia]_sway_hair</code> folder from <code>Mods</code>. Your saves and sims are not touched.</p><p class="ru">Удалите <code>[marsiellia]_sway_hair.addon64</code> из <code>Game\Bin</code> и папку <code>[marsiellia]_sway_hair</code> из <code>Mods</code>, если Вы её туда клали. С сохранениями и симами ничего не случится.</p></div>
+  </div>
+  <div class="post" id="help">
+    <h2 class="en">if it doesn't work</h2><h2 class="ru">если не работает</h2>
+    <p class="en">First see whether ReShade starts at all: its banner appears at the top of the screen for a few seconds while the game loads. Then find your case below.</p>
+    <p class="ru">Сначала проверим, запускается ли сам ReShade: пока игра загружается, вверху экрана на несколько секунд появляется его полоска. А дальше ищите свой случай.</p>
+    <div>
+    <details open><summary><span class="en">There is no ReShade banner</span><span class="ru">Полоски ReShade нет</span></summary><p class="en">Look into <code>Game\Bin</code>: there should be a file called <code>dxgi.dll</code>, that is ReShade. If it is missing, close the game and run the ReShade installer again. If it is there, check that the game runs on DirectX 11: if you once added <code style="white-space:nowrap">-dx9</code> to the launch options, remove it.</p><p class="ru">Загляните в <code>Game\Bin</code>: там должен лежать файл <code>dxgi.dll</code>, это и есть ReShade. Нет его? Закройте игру и запустите установщик ReShade ещё раз. Если файл на месте, проверьте, что игра работает на DirectX 11: может, в параметрах запуска когда-то остался <code style="white-space:nowrap">-dx9</code>, уберите его.</p></details>
+    <details><summary><span class="en">The banner is there, but hair stays still</span><span class="ru">Полоска есть, а волосы не двигаются</span></summary><p class="en">Press <kbd>Home</kbd> to open ReShade and look at the Add-ons tab. If sway hair is not in the list, either ReShade is the regular build without full add-on support, or the <code>.addon64</code> file is not in <code>Game\Bin</code>, or it is still inside the zip. If it is in the list, open its settings and look at “Style”: if it says “Off”, the movement is switched off. Then try long loose hair: <a href="#faq">some hairstyles don't move</a> on purpose.</p><p class="ru">Нажмите <kbd>Home</kbd>, чтобы открыть ReShade, и зайдите на вкладку «Дополнения» (Add-ons). Нет там sway hair? Значит, либо стоит обычный ReShade без полной поддержки аддонов, либо файл <code>.addon64</code> лежит не в <code>Game\Bin</code>, либо он так и остался в архиве. Если в списке он есть, раскройте его настройки и посмотрите на строку «Style»: если там «Off», движение просто выключено. И попробуйте длинные распущенные волосы, потому что <a href="#faq">некоторые причёски</a> не двигаются специально.</p></details>
+    <details><summary><span class="en">It worked, and then the files disappeared</span><span class="ru">Всё работало, а потом файлы пропали</span></summary><p class="en">In summer 2025 an update of the EA app deleted ReShade files when the game started. EA has fixed it, so update the EA app first, then install ReShade again. If the file vanishes once more, look at your antivirus history.</p><p class="ru">Летом 2025 года обновление EA app удаляло файлы ReShade при запуске игры. EA это уже исправила, поэтому сначала обновите EA app, а потом поставьте ReShade ещё раз. Если файл снова пропадёт, загляните в журнал антивируса: может, это он.</p></details>
+    <details><summary><span class="en">My antivirus complains</span><span class="ru">Ругается антивирус</span></summary><p class="en">Antivirus programs can be wary of files that work inside another program, and this mod is one. If your copy came from the links on this site, you can restore that one file from quarantine. If it came from anywhere else, delete it. Don't turn the antivirus off.</p><p class="ru">Антивирусы бывают настороже с файлами, которые работают внутри другой программы, а мод именно такой. Если Вы скачали файл по ссылкам с этого сайта, верните из карантина только его. Если откуда-то ещё, лучше удалите. А сам антивирус, пожалуйста, не выключайте.</p></details>
+    <details><summary><span class="en">The game crashes or won't start</span><span class="ru">Игра вылетает или не запускается</span></summary><p class="en">Move the <code>.addon64</code> file out of <code>Game\Bin</code> and start the game. If it runs, the mod is to blame: look in <a href="#get">downloads</a> for a version made for your patch. If it still crashes, the cause is something else, so check ReShade and your other mods.</p><p class="ru">Уберите файл <code>.addon64</code> из <code>Game\Bin</code> и запустите игру. Заработала? Значит, дело в моде: посмотрите в разделе <a href="#get">скачать</a>, есть ли версия для Вашего патча. Если всё равно вылетает, причина в чём-то другом: проверьте ReShade и остальные моды.</p></details>
+    </div>
+  </div>
+</section>
+
+<section id="p-devlog">
+  <div id="changes" style="display:contents"></div>
+</section>
+
+<section id="p-faq">
+  <div class="post">
+    <h2 class="en oval">for hair creators</h2><h2 class="ru oval">для тех, кто делает причёски</h2>
+    <p class="en">You don't have to do anything special. A few things help:</p><p class="ru">Ничего особенного делать не нужно, но есть пара хитростей, с которыми волосы двигаются лучше:</p>
+    <ul class="h en"><li>keep the hair as its own mesh, separate from hats and accessories</li><li>a few big ponytails or braids each swing on their own, while lots of small braids move together, like loose hair</li><li>keep tips on top of the clothes in the rest pose. If they start inside, the mod can only pull out some of them</li></ul>
+    <ul class="h ru"><li>делайте волосы отдельной сеткой, а не вместе со шляпой или аксессуаром</li><li>если крупных хвостов или кос несколько, каждый качается сам по себе. А когда мелких косичек много, они двигаются вместе, как распущенные волосы</li><li>следите, чтобы в исходной позе кончики лежали поверх одежды. Если они внутри, мод вытащит только часть</li></ul>
+  </div>
+  <div class="post" id="known">
+    <h2 class="en">known issues</h2><h2 class="ru">известные проблемы</h2>
+    <p class="en">I already know about these, so there's no need to write to me about them. When I fix something, I take it off the list.</p>
+    <p class="ru">Про это я уже знаю, так что отдельно писать не нужно. Как только что-то исправлю, уберу из списка.</p>
+    <ul class="h no en"><li>braids over the shoulder and thick hair can slip into clothes in places, mostly on sharp turns</li><li>short hairstyles move only a little, so it is easy to miss</li><li>the game only updates the portrait at the bottom of the screen when a sim's outfit or mood changes, so wet or freshly dried hair shows up there a little later</li><li>on short cuts with painted-on hair, water also darkens the skin underneath</li><li>not tested yet: whether hair gets wet in a lake or a fountain</li><li>not tested yet: ReShade presets and body physics mods</li></ul>
+    <ul class="h no ru"><li>косы на плече и густые волосы иногда проваливаются в одежду, особенно на резких поворотах</li><li>короткие причёски двигаются совсем чуть-чуть, это легко не заметить</li><li>портрет внизу экрана игра обновляет сама, только когда у сима меняется одежда или настроение, поэтому мокрые или уже высохшие волосы видны на нём не сразу</li><li>у коротких стрижек с нарисованными волосами от воды темнеет и кожа под ними</li><li>я ещё не проверяла, мокнут ли волосы в озере и в фонтане</li><li>я ещё не проверяла мод вместе с пресетами ReShade и модами на физику тела</li></ul>
+    <p class="en">Found something else? <a href="#contact">Write to me</a>.</p><p class="ru">Нашли что-то ещё? <a href="#contact">Расскажите мне</a>.</p>
+  </div>
+  <div class="post">
+    <h2 class="en">why doesn't this hair move?</h2><h2 class="ru">почему эта причёска не качается?</h2>
+    <p class="en">Everything that lies close to the skull is held still on purpose, otherwise the scalp would slide. So these stay put:</p>
+    <p class="ru">Всё, что лежит вплотную к черепу, закреплено специально, иначе вместе с волосами поехала бы и кожа головы. Поэтому не двигаются:</p>
+    <ul class="h no en"><li>short cuts, buns and space buns</li><li>bobs, except for the very tips</li><li>hair that is part of a hat or of the head mesh</li><li>hair on babies, toddlers and pets</li></ul>
+    <ul class="h no ru"><li>короткие стрижки, пучки и гульки</li><li>каре, кроме самых кончиков</li><li>волосы, которые сделаны частью шляпы или головы</li><li>волосы младенцев, малышей и питомцев</li></ul>
+  </div>
+  <div class="post">
+    <h2 class="en">Maxis Match or alpha?</h2><h2 class="ru">Maxis Match или альфа?</h2>
+    <p class="en">Both. The mod works with hair of any style, but it looks better on Maxis Match. Alpha hair is built from many flat strips. When they move, the strips can pass through each other and give ugly shading.</p>
+    <p class="ru">Подойдут и те, и другие, но с Maxis Match получается красивее. Альфа-волосы собраны из множества плоских плашек. Когда они двигаются, то могут проходить друг сквозь друга, и на волосах появляются некрасивые тени.</p>
+  </div>
+  <div class="post">
+    <h2 class="en">not every hairstyle will look right</h2><h2 class="ru">не все причёски будут выглядеть хорошо</h2>
+    <p class="en">The mod sees hair as one mesh and can't tell what each piece is made of. You may notice this:</p>
+    <p class="ru">Мод видит причёску как одну сетку и не понимает, где там волосы, а где заколка. Поэтому бывает такое:</p>
+    <ul class="h no en"><li>at this stage of the mod, hard things built into the hair (clips, beads, bows, metal rings) move and bend together with it, so expect a surprise now and then</li><li>thin, flat hair with few layers can stretch or lose its shape</li></ul>
+    <ul class="h no ru"><li>твёрдые детали (заколки, бусины, банты, кольца) пока двигаются и гнутся вместе с волосами, и выглядит это иногда неожиданно</li><li>тонкие плоские причёски, где мало слоёв, могут растягиваться и терять форму</li></ul>
+    <p class="en">If a hairstyle looks odd, pick a calmer style in the mod settings (“Style”, then “Calm”) or turn the movement off there.</p><p class="ru">Если причёска выглядит странно, выберите в настройках мода стиль поспокойнее (строка «Style», вариант «Calm»). Там же движение можно совсем выключить.</p>
+  </div>
+  <div class="post">
+    <h2 class="en">other questions</h2><h2 class="ru">другие вопросы</h2>
+    <p class="en">Mod not starting? See <a href="#help">if it doesn't work</a>.</p><p class="ru">Мод не запускается? Загляните в раздел <a href="#help">если не работает</a>.</p>
+    <div>
+    <details open><summary><span class="en">Does it work with CC hair?</span><span class="ru">А с CC-причёсками работает?</span></summary><p class="en">Yes. The mod reads the hair your sim is wearing, whoever made it.</p><p class="ru">Да! Мод берёт ту причёску, которая сейчас на симе, и неважно, кто её сделал.</p></details>
+    <details id="safe"><summary><span class="en">Is it safe?</span><span class="ru">Это безопасно?</span></summary><ul class="h en"><li>it doesn’t go online and doesn’t send anything anywhere</li><li>it doesn’t change the game’s own files or your saves</li><li>of all the keys, it only checks its own</li><li>it only writes its own things to disk: settings, a temporary file and an error log</li></ul><ul class="h ru"><li>мод не выходит в интернет и ничего никуда не отправляет</li><li>не меняет файлы игры и сохранения</li><li>из всех клавиш проверяет только свои</li><li>записывает на диск только своё: настройки, временный файл и журнал ошибок</li></ul><p class="en">An antivirus may still be wary, because the mod works inside another program. <a href="#help">Here is what to do</a>.</p><p class="ru">Антивирус всё равно может заволноваться, потому что мод работает внутри другой программы. <a href="#help">Вот что тогда делать</a>.</p></details>
+    <details><summary><span class="en">Will it slow my game down?</span><span class="ru">Игра не начнёт тормозить?</span></summary><p class="en">The physics runs beside the game rather than inside its frame, and it updates less often when there are many sims around. Very heavy custom hair costs the most.</p><p class="ru">Я постаралась, чтобы мод не мешал игре: физика считается отдельно, а когда симов вокруг много, обновляется реже. Тяжелее всего ему даются очень тяжёлые CC-причёски.</p></details>
+    <details><summary><span class="en">Does it work on Mac or console?</span><span class="ru">А на Mac или консоли?</span></summary><p class="en">No, only on Windows.</p><p class="ru">К сожалению, нет, только на Windows.</p></details>
+    <details><summary><span class="en">The game updated and the hair stopped. What now?</span><span class="ru">Игра обновилась, и волосы замерли. Что делать?</span></summary><p class="en">Check the <a href="#get">downloads</a> for a version made for your patch. If there isn't one yet, remove the file for now and play as usual.</p><p class="ru">Загляните в раздел <a href="#get">скачать</a>: может, там уже есть версия для Вашего патча. Если пока нет, уберите файл мода на время и играйте как обычно.</p></details>
+    </div>
+  </div>
+</section>
+<section id="p-contact">
+  <div class="post">
+    <h2 class="en">contact</h2><h2 class="ru">контакты</h2>
+    <p class="en"><b>Bug reports and suggestions are welcome by email:</b></p><p class="ru"><b>Нашли баг или есть идея? Пишите мне на почту:</b></p>
+    <p class="mail"></p>
+    <p class="en">You can attach pictures or a short video, they help a lot.</p><p class="ru">Если есть картинки или короткое видео, приложите их к письму: с ними мне гораздо проще понять, что случилось.</p>
+    <h3 class="en">what to write about a bug</h3><h3 class="ru">что написать про баг</h3>
+    <ul class="h en"><li>which mod it is, its version and the version of the game</li><li>what your sim was doing, and whether it was Create a Sim or live mode</li><li>if it is about hair: the name of the hairstyle and who made it</li><li>a picture of the moment when it goes wrong</li><li>if you know it: your Windows, 10 or 11. To see the exact version, press <kbd>Win</kbd> + <kbd>R</kbd>, type <code>winver</code> and press <kbd>Enter</kbd></li><li>if you can find it: your graphics card, processor and how much memory (RAM) you have. They are in the Task Manager: press <kbd>Ctrl</kbd> + <kbd>Shift</kbd> + <kbd>Esc</kbd> and open Performance. If you can’t find something, don’t worry: write to me without it and we’ll figure it out together</li></ul>
+    <ul class="h ru"><li>что это за мод, какая у него версия и какая версия у игры</li><li>что в этот момент делал сим и где: в CAS или в режиме жизни</li><li>если дело в волосах, то как называется причёска и кто её сделал</li><li>картинку, на которой видно, что пошло не так</li><li>если знаете, какая у Вас Windows, 10 или 11. Точную версию легко посмотреть: нажмите <kbd>Win</kbd> + <kbd>R</kbd>, наберите <code>winver</code> и нажмите <kbd>Enter</kbd></li><li>если получится, какие у Вас видеокарта, процессор и сколько оперативной памяти. Всё это видно в диспетчере задач: нажмите <kbd>Ctrl</kbd> + <kbd>Shift</kbd> + <kbd>Esc</kbd> и откройте «Производительность». Если что-то не нашлось, не переживайте: пишите и так, разберёмся вместе</li></ul>
+  </div>
+  <div class="post">
+    <h2 class="en">elsewhere</h2><h2 class="ru">где ещё меня найти</h2>
+    <div class="links"></div>
+  </div>
+</section>
+</main>
+</div>
+<footer><div class="out"></div><p class="en">sway hair by marsiellia, 2026. A fan-made mod, not endorsed by or affiliated with Electronic Arts or Maxis.</p><p class="ru">sway hair, marsiellia, 2026. Фанатский мод, не связан с Electronic Arts и Maxis и не одобрен ими.</p><p class="legal"><a data-legal="0" href="terms.html#rules">mod rules</a> <a data-legal="1" href="terms.html#privacy">privacy policy</a></p></footer>
+
+<script src="content.js?v=81fbc8b3"></script>
+<script src="lang.js?v=88575397"></script>
+<script src="site.js?v=572a09ad"></script>
+<script>
+{
+onLang.push((l,t)=>{
+  const link=(u,x,c)=>u?`<a class="${c||''}" href="${esc(u)}" rel="noopener">${esc(x)}</a>`:'';
+  $('#vh').innerHTML='<tr>'+t.slice(0,5).map(x=>`<th scope="col">${x}</th>`).join('')+'</tr>';
+  $('#vb').innerHTML=VERSIONS.map(v=>'<tr>'+[`<b>${esc(v.version)}</b>`,esc(v.date[l]||v.date),esc(v.game[l]||v.game),esc(v.notes[l]||v.notes),v.file?link(v.file,t[5])+(v.mirror?'<br>'+link(v.mirror,t[6]):''):t[7]].map((x,i)=>`<td data-l="${t[i]}">${x}</td>`).join('')+'</tr>').join('');
+  const W=WORDS[l].log,vid=v=>'v-'+v.version.replace(/\W+/g,'-'),list=(h,o)=>{const a=o&&(o[l]||o.en)||[];return a.length?`<h3>${esc(h)}</h3><ul class="h">${a.map(x=>`<li>${esc(x)}</li>`).join('')}</ul>`:''};
+  $('#changes').innerHTML=VERSIONS.filter(v=>v.added||v.fixed).map(v=>`<article class="post" id="${vid(v)}"><p class="meta">${esc(v.date[l]||v.date.en||v.date)}</p><h2>${esc(W[0])} ${esc(v.version)}</h2>${list(W[1],v.added)}${list(W[2],v.fixed)}</article>`).join('');
+  const n=VERSIONS[0];$('#latest').innerHTML=n.file?link(n.file,`${t[5]} ${n.version}`,'big'):`<span class="off">${esc(n.version)}: ${t[7]}</span>`;
+    if(n.added||n.fixed)$('#latest').innerHTML+=`<a href="#${vid(n)}">${esc($(`nav a[href="#devlog"] .${l==='ru'?'ru':'en'}`).textContent)}: ${esc(W[0])} ${esc(n.version)}</a>`});
+start('home');
+}
+</script>
+</body>
+</html>

@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self' 'sha256-Foxnw59E/WK1tWaQJOmwMmRI6BJa/V8mx+nBu9UQZSE='; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' data: https://marsiellia.goatcounter.com; media-src 'self'; connect-src https://marsiellia.goatcounter.com; base-uri 'none'; form-action 'none'">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>marsiellia: mods for The Sims 4</title>
+<meta name="description" content="Mods for The Sims 4 by marsiellia, including sway hair, a real-time hair physics mod.">
+<link href="https://fonts.googleapis.com/css2?family=Lora:wght@700&family=Roboto:wght@400;700&display=swap" rel="stylesheet">
+<link rel="icon" href="favicon.ico" sizes="32x32">
+<link rel="icon" href="icon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="icon-180.png">
+<link rel="stylesheet" href="style.css?v=66946a02">
+</head>
+<body data-text="hub">
+<div class="blog">
+<header class="side who">
+  <h1>marsiellia</h1>
+  <p class="en">mods for The Sims 4</p><p class="ru">моды для The Sims 4</p>
+  <nav aria-label="Pages">
+    <a href="#mods"><span class="en">mods</span><span class="ru">моды</span></a>
+    <a href="#contact"><span class="en">contact</span><span class="ru">контакты</span></a>
+    <a class="sup" rel="noopener"><span class="en">support</span><span class="ru">поддержать</span></a>
+  </nav>
+  <div class="lang" role="group" aria-label="Language"><button id="l-en" type="button" lang="en">english</button><button id="l-fr" type="button" lang="fr">français</button><button id="l-es" type="button" lang="es">español</button><button id="l-ru" type="button" lang="ru">русский</button><button id="l-de" type="button" lang="de">deutsch</button><button id="l-pt" type="button" lang="pt-BR">português</button></div>
+  <div class="out"></div>
+</header>
+<main>
+<section id="p-mods">
+  <div id="cards" style="display:contents"></div>
+  <div class="post">
+    <h2 class="en">more is on the way</h2><h2 class="ru">скоро будет больше</h2>
+    <p class="en">New mods will appear on this page.</p><p class="ru">Новые моды будут появляться здесь, так что заглядывайте.</p>
+  </div>
+</section>
+
+<section id="p-contact">
+  <div class="post">
+    <h2 class="en">contact</h2><h2 class="ru">контакты</h2>
+    <p class="en"><b>Bug reports and suggestions are welcome by email:</b></p><p class="ru"><b>Нашли баг или есть идея? Пишите мне на почту:</b></p>
+    <p class="mail"></p>
+    <p class="en">You can attach pictures or a short video, they help a lot.</p><p class="ru">Если есть картинки или короткое видео, приложите их к письму: с ними мне гораздо проще понять, что случилось.</p>
+    <h3 class="en">what to write about a bug</h3><h3 class="ru">что написать про баг</h3>
+    <ul class="h en"><li>which mod it is, its version and the version of the game</li><li>what your sim was doing, and whether it was Create a Sim or live mode</li><li>if it is about hair: the name of the hairstyle and who made it</li><li>a picture of the moment when it goes wrong</li><li>if you know it: your Windows, 10 or 11. To see the exact version, press <kbd>Win</kbd> + <kbd>R</kbd>, type <code>winver</code> and press <kbd>Enter</kbd></li><li>if you can find it: your graphics card, processor and how much memory (RAM) you have. They are in the Task Manager: press <kbd>Ctrl</kbd> + <kbd>Shift</kbd> + <kbd>Esc</kbd> and open Performance. If you can’t find something, don’t worry: write to me without it and we’ll figure it out together</li></ul>
+    <ul class="h ru"><li>что это за мод, какая у него версия и какая версия у игры</li><li>что в этот момент делал сим и где: в CAS или в режиме жизни</li><li>если дело в волосах, то как называется причёска и кто её сделал</li><li>картинку, на которой видно, что пошло не так</li><li>если знаете, какая у Вас Windows, 10 или 11. Точную версию легко посмотреть: нажмите <kbd>Win</kbd> + <kbd>R</kbd>, наберите <code>winver</code> и нажмите <kbd>Enter</kbd></li><li>если получится, какие у Вас видеокарта, процессор и сколько оперативной памяти. Всё это видно в диспетчере задач: нажмите <kbd>Ctrl</kbd> + <kbd>Shift</kbd> + <kbd>Esc</kbd> и откройте «Производительность». Если что-то не нашлось, не переживайте: пишите и так, разберёмся вместе</li></ul>
+  </div>
+  <div class="post">
+    <h2 class="en">elsewhere</h2><h2 class="ru">где ещё меня найти</h2>
+    <div class="links"></div>
+  </div>
+</section>
+</main>
+</div>
+<footer><div class="out"></div><p class="en">marsiellia, 2026. Fan-made mods, not endorsed by or affiliated with Electronic Arts or Maxis.</p><p class="ru">marsiellia, 2026. Фанатские моды, не связаны с Electronic Arts и Maxis и не одобрены ими.</p><p class="legal"><a data-legal="0" href="terms.html#rules">mod rules</a> <a data-legal="1" href="terms.html#privacy">privacy policy</a></p></footer>
+
+<script src="content.js?v=81fbc8b3"></script>
+<script src="lang.js?v=88575397"></script>
+<script src="site.js?v=572a09ad"></script>
+<script>
+onLang.push(l=>{$('#cards').innerHTML=MODS.map(m=>`<article class="post card"><a href="${esc(m.page)}" tabindex="-1" aria-hidden="true"><span class="vid"><video src="${esc(m.video)}" poster="${esc(m.still)}" muted loop playsinline preload="none"></video></span></a><div><h2><a href="${esc(m.page)}">${esc(m.name)}</a>${m.stage?` <small class="beta">${esc(m.stage)}</small>`:''}</h2><p>${esc(m.text[l]||m.text.en)}</p><p><a class="big" href="${esc(m.page)}">${esc(WORDS[l].open)}</a></p></div></article>`).join('')});
+start('mods');
+</script>
+</body>
+</html>
